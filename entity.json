@@ -1,0 +1,13 @@
+{
+  "id": "rte",
+  "display": "RTÉ",
+  "ticker": "RTE",
+  "kind": "semi_state",
+  "sector": "media",
+  "type": "public",
+  "url": "https://www.rte.ie",
+  "companyNumber": null,
+  "charityNumber": null,
+  "country": "IE",
+  "isPublic": false
+}
