@@ -1,6 +1,6 @@
 {
   "id": "rte",
-  "display": "RTÉ",
+  "display": "RT\u00c9",
   "ticker": "RTE",
   "kind": "semi_state",
   "sector": "media",
@@ -9,5 +9,5 @@
   "companyNumber": null,
   "charityNumber": null,
   "country": "IE",
-  "isPublic": false
+  "isPublic": true
 }
