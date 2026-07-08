@@ -1,0 +1,3 @@
+source_slug,source_family,title,year,origin,local_path,source_url,format,notes
+rte_finances_csv,annual_report_finance_extract,RTÉ finances extract,2011-2024,local,data/public/media/rte/finances.csv,,csv,Body-level finance extract derived from RTÉ annual report Financial History tables. Income rows are recorded in EUR_000 and have been converted to full euro in the flow seed where used.
+rte_inbound_public_funding_2011_2024_seed,manual_seed,RTÉ 2011-2024 inbound public funding seed,2011-2024,local,data/flows/inputs/rte/seed_2011_2024_inbound_public_funding.csv,,csv,Seed file used to generate RTÉ 2011-2024 intra-state funding rows from the combined licence fee and government funding total in each year's annual report Financial History table.
